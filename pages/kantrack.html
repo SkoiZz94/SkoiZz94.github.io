@@ -411,6 +411,46 @@
         </div>
     </div>
 
+    <!-- Announcement Modal -->
+    <div id="announcementModal" class="modal announcement-modal" style="display: flex;">
+        <div class="modal-content announcement-modal-content">
+            <div class="announcement-badge">Official Release</div>
+            <h2 class="announcement-title">KanTrack is Now Officially Live!</h2>
+            <p class="announcement-thanks">
+                Thank you for your incredible support during our journey here on skoizz94.github.io.
+                Your feedback and enthusiasm have been the driving force behind KanTrack's growth.
+            </p>
+            <div class="announcement-highlight">
+                <div class="announcement-highlight-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <div>
+                    <p>The official version of KanTrack has launched at</p>
+                    <a href="https://www.kantrack.com" target="_blank" rel="noopener noreferrer" class="announcement-link">www.kantrack.com</a>
+                </div>
+            </div>
+            <div class="announcement-warning">
+                <div class="announcement-warning-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                </div>
+                <div>
+                    <strong>Decommission Notice</strong>
+                    <p>This version will be permanently shut down on <strong>March 6th, 2026</strong>. Please export your board using the <em>Export Board (HTML)</em> button below and import it into the new version before that date.</p>
+                </div>
+            </div>
+            <div class="announcement-actions">
+                <a href="https://www.kantrack.com" target="_blank" rel="noopener noreferrer" class="announcement-cta-btn">Go to KanTrack.com</a>
+                <button class="announcement-dismiss-btn" onclick="document.getElementById('announcementModal').style.display='none'">I'll do it later</button>
+            </div>
+        </div>
+    </div>
+
     <!-- Link to External JS (ES Modules) -->
     <script type="module" src="../scripts/kantrack.js"></script>
 
