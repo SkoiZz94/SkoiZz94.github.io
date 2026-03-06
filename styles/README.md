@@ -40,54 +40,7 @@ The overall design uses an **Inspired glassmorphism** aesthetic:
 
 ---
 
-### 2. KanTrack Styles (`kantrack/` folder)
-
-**Purpose**: Full KanTrack styling, organized into modular files for maintainability.
-
-**File Structure**:
-```
-styles/kantrack/
-├── base.css        # Variables, reset, layout, board, columns, notes, buttons
-├── components.css  # Clocks, modals, sub-kanban, history, timers, priority
-├── features.css    # Notebook, search, notifications, tags, due dates, trash
-└── responsive.css  # All media queries for responsive design
-```
-
-#### `base.css`
-- **CSS Variables**: Colors, spacing, typography
-- **Reset & Body**: Base styles and dark background
-- **Header Bar**: `.top-header`, `.header-left`, `.header-right`, `.header-action-btn`
-- **Board Layout**: `.kanban-board` (4-column grid), `.column` (glassmorphism panels)
-- **Task Cards**: `.note`, `.priority-low/medium/high`, `.worked-time`, `.timestamp`
-- **Controls**: Input fields, buttons, control rows
-
-#### `components.css`
-- **Clocks**: `.clock`, `.chronometer-controls`, `.clock-add-button`
-- **Modals**: `.modal`, `.modal-content`, `.notes-editor`
-- **Sub-Tasks**: `.sub-kanban-header`, `.sub-kanban-board`, `.sub-task`
-- **Priority**: `.priority-controls`, `.quick-priority-menu`
-- **Timer**: `.timer-controls`, `.quick-time-menu`
-- **History**: `.history-list` with color-coded action types
-- **Image Viewer**: `.image-modal`, `.image-controls`, `.image-container`
-
-#### `features.css`
-- **Notebook Sidebar**: `.notebook-sidebar`, `.notebook-tree`, `.page-modal`
-- **Search**: `.search-wrapper`, `.controls-row-search`
-- **Notifications**: `.notification-container`, `.notification`
-- **Tags**: `.task-tags`, `.task-tag`, `.tag-selector`, `.tag-filter-btn`
-  - Dynamic tag colors using CSS variables (`--tag-color`, `--tag-bg`)
-- **Due Dates**: `.task-due-date`, `.due-date-today`, `.due-date-overdue`
-- **Trash**: `.trash-panel`, `.trash-item`, `.trash-toggle`
-
-#### `responsive.css`
-- **Desktop** (>1200px): Full 4-column board
-- **Tablet** (≤1024px): 2-column board, stacked controls
-- **Mobile** (≤768px): Single column, full-width sidebar, touch-optimized
-- **Small Mobile** (≤480px): Compact modal layouts
-
----
-
-### 3. `trainings-styles.css`
+### 2. `trainings-styles.css`
 
 **Purpose**: Training hub and sub-page styling
 
@@ -100,7 +53,7 @@ styles/kantrack/
 
 ---
 
-### 4. `cyberark-styles.css`
+### 3. `cyberark-styles.css`
 
 **Purpose**: Quiz application styling
 
@@ -115,7 +68,7 @@ styles/kantrack/
 
 ---
 
-### 5. `wincalc-styles.css`
+### 4. `wincalc-styles.css`
 
 **Purpose**: WIM Calculator form and results styling
 
@@ -148,9 +101,7 @@ Training sub-pages use `.nav-buttons` for dual buttons (Home + Back to Trainings
 
 ## Responsive Design
 
-- **Desktop** (>1200px): Full 4-column board, all features visible
-- **Tablet** (≤1024px): 2-column board, stacked notes areas
-- **Mobile** (≤640px): Single column, touch-optimized controls
+- All pages are responsive across desktop, tablet, and mobile screen sizes
 
 ---
 

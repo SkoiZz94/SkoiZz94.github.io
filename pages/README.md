@@ -10,44 +10,7 @@ All pages share:
 
 ---
 
-## 1. KanTrack (`kantrack.html`)
-
-### Purpose
-A full-featured productivity hub with task management (kanban board), notebook system, timezone clocks, and comprehensive export/import capabilities.
-
-### Structure
-- **Header**: Home button, Notebook toggle, KanTrack logo (center), Undo/Redo buttons, Trash toggle
-- **Clock Container**: Timezone clocks and chronometers
-- **Controls**: Task input field, Add button, Search bar, Tag filter buttons
-- **Kanban Board**: Four columns (To Do, In Progress, On Hold, Done)
-- **Notebook Sidebar**: Collapsible sidebar with folders and pages for notes
-- **Trash Panel**: View and restore deleted tasks
-- **Notes Area**: Permanent and temporary text areas
-- **Export/Import**: HTML export and file import buttons
-- **Task Modal**: Detailed task view with notes, sub-tasks, priority, timer, tags, due dates, history
-- **Image Modal**: Full-screen image viewer with zoom and pan
-- **Clock Modal**: Add timezone clocks or chronometers
-
-### Key Features
-- **Tag filtering**: Dynamic filter buttons based on pinned tags
-- **Pinned tags**: Pin custom tags for reuse across tasks
-- **Due dates**: Visual indicators for today (yellow) and overdue (red)
-- **Undo/Redo**: Full undo/redo for all actions (create, delete, edit, move, priority, timer, tags, due dates)
-- **Trash**: Recover deleted tasks (max 20 items)
-- **Data cleanup**: Automatic removal of duplicate/orphaned tasks on load
-
-**Linked Assets**:
-- `kantrack/base.css` - Core styles (variables, layout, board, cards)
-- `kantrack/components.css` - UI components (clocks, modals, sub-kanban)
-- `kantrack/features.css` - Feature styles (notebook, tags, search, trash)
-- `kantrack/responsive.css` - Media queries for responsive design
-- `kantrack.js` (ES modules entry point)
-- `kantrack-modules/` folder with modular JS files
-- jsPDF and JSZip (CDN)
-
----
-
-## 2. WIM Calculator (`wincalc.html`)
+## 1. WIM Calculator (`wincalc.html`)
 
 ### Purpose
 Portuguese workday/holiday calculator for office attendance compliance.
@@ -64,7 +27,7 @@ Portuguese workday/holiday calculator for office attendance compliance.
 
 ---
 
-## 3. Trainings Index (`trainingsindex.html`)
+## 2. Trainings Index (`trainingsindex.html`)
 
 ### Purpose
 Navigation hub for all training modules.
@@ -78,7 +41,7 @@ Navigation hub for all training modules.
 
 ---
 
-## 4. Linux Training (`linuxtraining.html`)
+## 3. Linux Training (`linuxtraining.html`)
 
 ### Purpose
 Curated links to Linux training resources.
@@ -93,7 +56,7 @@ Curated links to Linux training resources.
 
 ---
 
-## 5. Python Training (`pythontraining.html`)
+## 4. Python Training (`pythontraining.html`)
 
 ### Purpose
 Curated links to Python training resources.
@@ -108,7 +71,7 @@ Curated links to Python training resources.
 
 ---
 
-## 6. CyberArk Training Quiz (`cyberarktraining.html`)
+## 5. CyberArk Training Quiz (`cyberarktraining.html`)
 
 ### Purpose
 Interactive quiz for CyberArk certification preparation.
@@ -127,7 +90,7 @@ Interactive quiz for CyberArk certification preparation.
 
 ---
 
-## 7. Useful Stuff (`usefulstuff.html`)
+## 6. Useful Stuff (`usefulstuff.html`)
 
 ### Purpose
 Quick access to curated external resources.
